@@ -16,14 +16,17 @@ Quick use:
 clamshellctl on
 clamshellctl on 30m
 clamshellctl on --until-activity
+clamshellctl on --stay-on
 clamshellctl on 2h --until-activity
+clamshellctl on 2h --stay-on
 clamshellctl off
 clamshellctl status
 ```
 
 Bare `clamshellctl on` restores when keyboard, mouse, or trackpad activity
 resumes. Add `--until-activity` to a timed session to restore on either timer
-expiry or activity.
+expiry or activity. Use `--stay-on` to ignore activity until `off` or the timer
+expires.
 
 Upgrade later:
 
